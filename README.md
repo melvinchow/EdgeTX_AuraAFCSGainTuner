@@ -43,4 +43,4 @@ The script works with 3 physical buttons:
 
 # IN PROGRESS ; KNOWN ISSUES
 
-1) Touch screen buttons do not work
+V2 fixes the touch screen button functionality.
